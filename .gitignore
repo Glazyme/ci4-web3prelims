@@ -1,0 +1,5 @@
+.env
+vendor/
+writable/logs/*.log
+writable/session/ci_session*
+writable/debugbar/*.json

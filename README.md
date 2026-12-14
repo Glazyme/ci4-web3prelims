@@ -1,2 +1,31 @@
 # ci4-web3prelims
-A group portfolio website developed for the WEB3 Preliminary Examination, showcasing our members, skills, projects, and individual contributions through a professional and user-friendly interface.
+Group portfolio website built with CodeIgniter 4.
+
+Live site: https://web3prelims.ifree.page/
+
+## Members and Modules
+| Member | Module |
+|---|---|
+| Ma. Allyssa Louise C. Illut | Home, About and Developers pages |
+| Benjie Caaya | Projects, School and Contact pages |
+| Mary Joy Ragas | Navigation bar and website layout |
+
+## How to Install and Run
+1. Install PHP 8.2 or higher (XAMPP) with intl and mbstring enabled.
+2. Clone: `git clone https://github.com/Glazyme/ci4-web3prelims.git`
+3. Create a `.env` file in the project folder:
+   ```
+   CI_ENVIRONMENT = development
+   app.baseURL = 'http://localhost:8080/'
+   ```
+4. Run `php -S localhost:8080` in the project folder.
+5. Open http://localhost:8080/
+
+## OOP Topics
+| Topic | File | Line |
+|---|---|---|
+| Class | app/Controllers/Home.php | 5 |
+| Inheritance | app/Controllers/Home.php | 5 |
+| Abstract class | app/Controllers/BaseController.php | 23 |
+| Encapsulation (private method) | app/Controllers/Home.php | 137 |
+| Method call on the object ($this) | app/Controllers/Home.php | 11 |
