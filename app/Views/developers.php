@@ -40,7 +40,7 @@
             <div class="section-heading">
                 <p class="eyebrow">02 / Meet the developers</p>
                 <h2>Three people, many possibilities.</h2>
-                <p>Profile content is editable. Add each member's own bio, interests, skills, and contribution when details are ready.</p>
+                <p>Get to know the people behind the portfolio: their interests, skills, and what each one brings to the team.</p>
             </div>
             <div class="developer-grid">
                 <?php foreach ($members as $index => $member): ?>
