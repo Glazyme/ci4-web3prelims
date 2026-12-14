@@ -40,7 +40,8 @@
             <div class="section-heading">
                 <p class="eyebrow">02 / Meet the developers</p>
                 <h2>Three people, many possibilities.</h2>
-                <p>Get to know the people behind the portfolio: their interests, skills, and what each one brings to the team.</p>
+                <p>Get to know the people behind the portfolio: their interests, skills, and what each one brings to the team.developers.php</p>
+                
             </div>
             <div class="developer-grid">
                 <?php foreach ($members as $index => $member): ?>
