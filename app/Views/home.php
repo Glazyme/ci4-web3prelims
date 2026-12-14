@@ -63,7 +63,7 @@
                 <h2>Every project is a chance to learn something new.</h2>
             </div>
             <div>
-                <p>Explore sample projects, learn about our school, or reach out through the contact page.</p>
+                <p>Explore our sample projects, learn more about our school, or reach out through the contact page. We would love to hear from you.</p>
                 <a class="button button-light" href="<?= base_url('projects') ?>">See our projects <span aria-hidden="true">↗</span></a>
             </div>
         </div>
