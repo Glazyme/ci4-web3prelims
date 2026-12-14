@@ -52,6 +52,8 @@
                 <span>Creativity</span>
                 <span>Dedication</span>
                 <span>Continuous learning</span>
+                <span>Communication</span>
+                <span>Adaptability</span>
             </div>
         </div>
     </section>
