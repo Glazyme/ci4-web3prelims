@@ -144,7 +144,7 @@ class Home extends BaseController
                 'bio'          => 'A motivated and adaptable individual eager to learn, grow, and develop new skills in technology. He is committed to gaining new knowledge, improving his technical abilities, and taking on new challenges.',
                 'skills'       => ['Works independently or collaboratively', 'Communication'],
                 'interests'    => 'Technology, website development, troubleshooting, and innovation.',
-                'contribution' => '[Add Benjie\'s contribution to the team.]',
+                'contribution' => 'Actively participates in group discussions, shares creative ideas, and helps develop solutions to project challenges. Contributes to planning, organizing tasks, and ensuring that team objectives are achieved through cooperation.',
             ],
             [
                 'name'         => 'Louise Illut',

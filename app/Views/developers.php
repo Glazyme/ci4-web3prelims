@@ -40,7 +40,8 @@
             <div class="section-heading">
                 <p class="eyebrow">02 / Meet the developers</p>
                 <h2>Three people, many possibilities.</h2>
-                <p>Profile content is editable. Add each member's own bio, interests, skills, and contribution when details are ready.</p>
+                <p>Get to know the people behind the portfolio: their interests, skills, and what each one brings to the team.developers.php</p>
+                
             </div>
             <div class="developer-grid">
                 <?php foreach ($members as $index => $member): ?>
@@ -149,11 +150,11 @@
             <div>
                 <p class="eyebrow">07 / Contact the team</p>
                 <h2>Have an idea to share?</h2>
-                <p>We’d love to hear from you. Add your group's real contact details when they’re available.</p>
+                <p>Questions, feedback, or ideas? Send us a message through the contact form or reach us by email.</p>
             </div>
             <div class="contact-placeholder">
                 <p><span>Email</span> <a href="mailto:blm.devteam@gmail.com">blm.devteam@gmail.com</a></p>
-                <p><span>Social</span> <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+                <p><span>Social</span> <a href="https://github.com/Glazyme/ci4-web3prelims" target="_blank" rel="noopener noreferrer">GitHub</a></p>
                 <a class="button button-light" href="<?= base_url('contact') ?>">Open contact form <span aria-hidden="true">↗</span></a>
             </div>
         </div>
