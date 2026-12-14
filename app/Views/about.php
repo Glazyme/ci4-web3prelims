@@ -6,7 +6,7 @@
         <div class="container page-hero-inner">
             <p class="eyebrow">About the team</p>
             <h1>Different perspectives.<br><span>One shared goal.</span></h1>
-            <p>We are Benjie, Louise, and Mary Joy, three aspiring developers learning and creating together.</p>
+            <p>We are Benjie, Louise, and Mary Joy, three aspiring developers learning and creating together through this portfolio</p>
         </div>
     </section>
 
