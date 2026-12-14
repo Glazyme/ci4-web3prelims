@@ -6,7 +6,7 @@
         <div class="container page-hero-inner">
             <p class="eyebrow">About the team</p>
             <h1>Different perspectives.<br><span>One shared goal.</span></h1>
-            <p>We are Benjie, Louise, and Mary Joy, three aspiring developers learning and creating together through this portfolio</p>
+            <p>We are Benjie, Louise, and Mary Joy, three aspiring developers learning and creating together through this portfoliogit add .</p>
         </div>
     </section>
 
@@ -19,7 +19,7 @@
             <div class="story-copy">
                 <p>Our group is united by a shared interest in technology and a goal of growing as developers. We bring our ideas together, approach challenges with curiosity, and learn from each step of the process.</p>
                 <p>Creativity, dedication, and collaboration shape how we work as a team. This portfolio is a place to share our work and document what we are learning.</p>
-                <a class="text-link" href="<?= base_url('developers') ?>">Get to know each developer <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="<?= base_url('developers') ?>">Every member brings a different strength, and together we turn ideas into working websites. <span aria-hidden="true">↗</span></a>
             </div>
         </div>
 
