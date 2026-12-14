@@ -150,7 +150,7 @@
             <div>
                 <p class="eyebrow">07 / Contact the team</p>
                 <h2>Have an idea to share?</h2>
-                <p>We’d love to hear from you. Add your group's real contact details when they’re available.</p>
+                <p>Questions, feedback, or ideas? Send us a message through the contact form or reach us by email.</p>
             </div>
             <div class="contact-placeholder">
                 <p><span>Email</span> <a href="mailto:blm.devteam@gmail.com">blm.devteam@gmail.com</a></p>
