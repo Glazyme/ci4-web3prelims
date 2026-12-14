@@ -154,7 +154,7 @@
             </div>
             <div class="contact-placeholder">
                 <p><span>Email</span> <a href="mailto:blm.devteam@gmail.com">blm.devteam@gmail.com</a></p>
-                <p><span>Social</span> <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+                <p><span>Social</span> <a href="https://github.com/Glazyme/ci4-web3prelims" target="_blank" rel="noopener noreferrer">GitHub</a></p>
                 <a class="button button-light" href="<?= base_url('contact') ?>">Open contact form <span aria-hidden="true">↗</span></a>
             </div>
         </div>
