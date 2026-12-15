@@ -6,7 +6,7 @@
         <div class="container page-hero-inner">
             <p class="eyebrow">About the team</p>
             <h1>Different perspectives.<br><span>One shared goal.</span></h1>
-            <p>We are Benjie, Louise, and Mary Joy, three aspiring developers learning and creating together through this portfoliogit add .</p>
+            <p>We are Benjie, Louise, and Mary Joy, three aspiring developers learning and creating together through this portfolio.</p>
         </div>
     </section>
 
@@ -19,7 +19,8 @@
             <div class="story-copy">
                 <p>Our group is united by a shared interest in technology and a goal of growing as developers. We bring our ideas together, approach challenges with curiosity, and learn from each step of the process.</p>
                 <p>Creativity, dedication, and collaboration shape how we work as a team. This portfolio is a place to share our work and document what we are learning.</p>
-                <a class="text-link" href="<?= base_url('developers') ?>">Every member brings a different strength, and together we turn ideas into working websites. <span aria-hidden="true">↗</span></a>
+                <p>Every member brings a different strength, and together we turn ideas into working websites.</p>
+                <a class="text-link" href="<?= base_url('developers') ?>">Get to know each developer <span aria-hidden="true">↗</span></a>
             </div>
         </div>
 
@@ -55,6 +56,31 @@
                 <span>Communication</span>
                 <span>Adaptability</span>
             </div>
+        </div>
+    </section>
+
+    <section class="section-block container" id="how-we-work">
+        <div class="section-heading">
+            <p class="eyebrow">How we work</p>
+            <h2>Our team workflow.</h2>
+            <p>Every page of this portfolio goes through the same simple process.</p>
+        </div>
+        <div class="values-grid">
+            <article class="value-card">
+                <span>01</span>
+                <h3>Plan</h3>
+                <p>We divide the pages by module so each member knows what to build.</p>
+            </article>
+            <article class="value-card">
+                <span>02</span>
+                <h3>Build</h3>
+                <p>We work on our own branches and save progress through small, clear commits.</p>
+            </article>
+            <article class="value-card">
+                <span>03</span>
+                <h3>Review</h3>
+                <p>A teammate checks every pull request before it is merged into the main branch.</p>
+            </article>
         </div>
     </section>
 </main>
