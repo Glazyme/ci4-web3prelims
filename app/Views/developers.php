@@ -40,16 +40,19 @@
             <div class="section-heading">
                 <p class="eyebrow">02 / Meet the developers</p>
                 <h2>Three people, many possibilities.</h2>
-                <p>Get to know the people behind the portfolio: their interests, skills, and what each one brings to the team.developers.php</p>
-                
+                <p>Get to know the people behind the portfolio: their interests, skills, and what each one brings to the team.</p>
             </div>
             <div class="developer-grid">
                 <?php foreach ($members as $index => $member): ?>
                     <article class="developer-card" id="<?= esc(strtolower(str_replace(' ', '-', $member['name']))) ?>">
                         <div class="developer-card-top">
-                            <div class="profile-placeholder profile-placeholder-large" role="img" aria-label="Profile image placeholder for <?= esc($member['name']) ?>">
-                                <span><?= esc($member['avatar']) ?></span>
-                                <small>ADD<br>PHOTO</small>
+                            <div class="profile-placeholder profile-placeholder-large" role="img" aria-label="Profile photo of <?= esc($member['name']) ?>">
+                                <?php if (! empty($member['photo'])): ?>
+                                    <img src="<?= base_url($member['photo']) ?>" alt="<?= esc($member['name']) ?>" style="width:100%;height:100%;object-fit:cover;">
+                                <?php else: ?>
+                                    <span><?= esc($member['avatar']) ?></span>
+                                    <small>ADD<br>PHOTO</small>
+                                <?php endif; ?>
                             </div>
                             <span class="developer-number">0<?= esc((string) ($index + 1)) ?></span>
                         </div>
