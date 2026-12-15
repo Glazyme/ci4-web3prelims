@@ -141,6 +141,7 @@ class Home extends BaseController
                 'name'         => 'Benjie Caaya',
                 'designation'  => 'Developer 01',
                 'avatar'       => 'B',
+                'photo'        => 'image/benjie.jpg',
                 'bio'          => 'A motivated and adaptable individual eager to learn, grow, and develop new skills in technology. He is committed to gaining new knowledge, improving his technical abilities, and taking on new challenges.',
                 'skills'       => ['Works independently or collaboratively', 'Communication'],
                 'interests'    => 'Technology, website development, troubleshooting, and innovation.',
@@ -150,6 +151,7 @@ class Home extends BaseController
                 'name'         => 'Louise Illut',
                 'designation'  => 'Developer 02',
                 'avatar'       => 'L',
+                'photo'        => 'image/louise.jpeg',
                 'bio'          => 'A curious and creative individual who enjoys exploring new ideas, discovering different perspectives, and continuously learning. Louise is passionate about literature, music, language learning, anime, and adventures that offer new experiences and opportunities for personal growth.',
                 'skills'       => [
                     'Research and information gathering',
@@ -168,6 +170,7 @@ class Home extends BaseController
                 'name'         => 'Mary Joy Ragas',
                 'designation'  => 'Developer 03',
                 'avatar'       => 'M',
+                'photo'        => 'image/joy.jpg',
                 'bio'          => 'An aspiring web developer and IT student with a strong foundation in database management and front-end design. Passionate about building functional, user-friendly applications and solving real-world problems through clean code.',
                 'skills'       => ['HTML and CSS', 'SQL and database management'],
                 'interests'    => 'Web design, database architecture, and user interface (UI) development.',
