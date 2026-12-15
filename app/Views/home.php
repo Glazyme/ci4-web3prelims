@@ -39,9 +39,13 @@
         <div class="member-grid">
             <?php foreach ($members as $member): ?>
                 <article class="member-card">
-                    <div class="profile-placeholder" role="img" aria-label="Profile image placeholder for <?= esc($member['name']) ?>">
-                        <span><?= esc($member['avatar']) ?></span>
-                        <small>PHOTO<br>PLACEHOLDER</small>
+                    <div class="profile-placeholder" role="img" aria-label="Profile photo of <?= esc($member['name']) ?>">
+                        <?php if (! empty($member['photo'])): ?>
+                            <img src="<?= base_url($member['photo']) ?>" alt="<?= esc($member['name']) ?>" style="width:100%;height:100%;object-fit:cover;">
+                        <?php else: ?>
+                            <span><?= esc($member['avatar']) ?></span>
+                            <small>PHOTO<br>PLACEHOLDER</small>
+                        <?php endif; ?>
                     </div>
                     <div class="member-meta"><?= esc($member['designation']) ?></div>
                     <h3><?= esc($member['name']) ?></h3>
